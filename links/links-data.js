@@ -40,7 +40,7 @@ window.OFFWORKBOT_HUB = {
     {
       label: "공식 블로그",
       sub: "무료 파이썬 코드",
-      icon: "</>",
+      icon: "&lt;/&gt;",
       url: "https://www.offworkbot.com",
       accent: "#ffd644",
     },
